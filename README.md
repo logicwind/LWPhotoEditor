@@ -100,9 +100,14 @@ dependencies: [
 #### CocoaPods
 To integrate LWPhotoEditor into your Xcode project using CocoaPods, specify it to a target in your Podfile:
 
+CocoaPods Trunk became read-only on 2 December 2026, so new versions are published to the
+[AppsOnAir specs repo](https://github.com/apps-on-air/cocoapods-specs). Keep **both** `source`
+lines: the second one is Trunk, which your other pods need.
+
 ```
-source 'https://github.com/CocoaPods/Specs.git'
-platform :ios, '10.0'
+source 'https://github.com/apps-on-air/cocoapods-specs.git'
+source 'https://cdn.cocoapods.org/'
+platform :ios, '15.0'
 use_frameworks!
 
 target 'MyApp' do
